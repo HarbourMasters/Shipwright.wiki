@@ -26,3 +26,5 @@ What this might look like in practice
 ```
 
 ### Name parity with Archipelago
+
+### Come up with a cleaner and more consistent way of branching from vanilla code
