@@ -15,7 +15,7 @@ What this might look like in practice
   if (rc.isShuffled()) {
     if (rc.isObtainable() && !rc.isObtained()) {
       this->actionFunc = En_CowIdle;
-      Randomzier_ObtainRandomizerCheck(rc);
+      rc.obtain();
     } else {
       this->actionFunc = En_CowReturnToIdle;
       this->actor.textId = 0x4011;
