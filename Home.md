@@ -26,5 +26,6 @@ What this might look like in practice
 ```
 
 ### Name parity with Archipelago
+This would mean renaming the check names internally, ala the `rcSpoilerName` "ToT Light Arrow Cutscene" in our code becoming "ToT Light Arrows Cutscene". We can keep the `rcShortName` value for all these changes whatever we decide we want, whether that's how they are now or matching the spoiler name.
 
 ### Come up with a cleaner and more consistent way of branching from vanilla code
