@@ -31,5 +31,5 @@ This would mean renaming the check names internally, ala the `rcSpoilerName` "To
 ### Come up with a cleaner and more consistent way of branching from vanilla code
 
 ### Extensible language support system
-3DS Rando doesn't support German at the moment, and with PAL ROM support done, NTSC and the eventual Japanese translation will be next.
+3DS Rando doesn't support German at the moment, and with PAL ROM support done, NTSC and the eventual Japanese translation will be next.<br>
 Also, we should be able to make it so that the hints and such can be created on file create, or even on the fly, instead of relying on hint text in the spoiler, that way people who share spoilers across primary languages can still get the rando texts in their language.
